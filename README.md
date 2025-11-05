@@ -1,4 +1,4 @@
-# 🏢 Hostel Management System
+# 🏢 Hostel Management System Project
 
 A modern **Android + Firebase-based** Hostel Management System designed to automate and streamline the operations of college hostels and working accommodations. Built with a secure, scalable, and user-friendly approach, this project simplifies daily hostel tasks like room allotment, fee tracking, attendance, and complaint resolution.
 
@@ -17,10 +17,4 @@ A modern **Android + Firebase-based** Hostel Management System designed to autom
 
 ---
 
-## 🛠️ Technologies Used
 
-- **Android Studio** (Java)
-- **MySQL Workbench** – Structured backend database
-- **Firebase Realtime Database** – Real-time data sync
-- **Firebase Authentication** – Secure user management
-- **Firebase Emulator Suite** – API & backend testing
